@@ -1,0 +1,106 @@
+.maindiv{
+    display: flex;
+    border: black solid;
+    background-image: url(desert1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 25px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+.Adventure{
+    border:0;
+    background-color: white;
+    flex-basis:250px;
+    height: 430px;
+    width: 100%;
+    border-radius: 5%;
+    margin-top: 100px;
+    overflow: hidden;
+    cursor: pointer;
+     /*transition effect*/
+    transition: background-color 0.3s ease,transform 0.2s ease;
+ 
+}
+.Adventure:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+.Sports{
+    border:0;
+background-color: white;
+flex-basis: 250px;
+ height: 430px;
+ width: 100%;
+ border-radius: 5%;
+  margin-top: 100px;
+  cursor: pointer;
+  /*transition effect*/
+transition: background-color 0.3s ease,transform 0.2s ease;
+ 
+
+}
+.Sports:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+.Wildlife{
+    border:0;
+    background-color: white;
+    flex-basis: 250px;
+    height: 430px;
+    width: 100%;
+    border-radius: 5%;
+    margin-top: 100px;
+    cursor: pointer;
+    /*transition effect*/
+transition: background-color 0.3s ease,transform 0.2s ease;
+    
+}
+.Wildlife:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+.sportsfooter{
+    display: flex;
+    background-color: blue;
+    gap: 25px;
+    height: 14%;
+     text-align: center;
+}
+
+
+.Adventurefooter{
+    display:flex;
+    background-color: aquamarine;
+    gap: 25px;
+     height:21%;
+     text-align: center;
+
+
+}
+.Wildlifefooter{
+    display:flex;
+    background-color: greenyellow;
+    gap: 25px;
+     height: 14%;
+      text-align: center;
+      /* border-bottom-left-radius: 4%; */
+      /* border-bottom-right-radius: 4%; */
+}
+.post-blue{
+    color: blue;
+}
+.post-brown{
+    color: brown;
+}
+.post-green{
+    color: green;
+}
+.p{
+    text-align: center;
+    padding: 20px;
+}
